@@ -4,11 +4,19 @@
   "type": "module",
   "scripts": {
     "data": "node scripts/generate-data.js",
-    "seed": "node scripts/seed.js"
+    "seed": "node scripts/seed.js",
+    "secret": "node scripts/add-secret.js",
+    "start": "node src/server.js",
+    "test": "node --test"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
     "dotenv": "^18.0.10",
-    "pg": "^8.23.1"
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
   }
 }
