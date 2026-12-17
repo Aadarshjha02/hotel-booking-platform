@@ -1,0 +1,758 @@
+[
+ {
+  "property": "Harbour Stays Colaba",
+  "area": "Colaba",
+  "number": "101",
+  "room_type": "Standard"
+ },
+ {
+  "property": "Harbour Stays Colaba",
+  "area": "Colaba",
+  "number": "102",
+  "room_type": "Standard"
+ },
+ {
+  "property": "Harbour Stays Colaba",
+  "area": "Colaba",
+  "number": "103",
+  "room_type": "Standard"
+ },
+ {
+  "property": "Harbour Stays Colaba",
+  "area": "Colaba",
+  "number": "104",
+  "room_type": "Deluxe"
+ },
+ {
+  "property": "Harbour Stays Colaba",
+  "area": "Colaba",
+  "number": "105",
+  "room_type": "Deluxe"
+ },
+ {
+  "property": "Harbour Stays Colaba",
+  "area": "Colaba",
+  "number": "106",
+  "room_type": "Deluxe"
+ },
+ {
+  "property": "Harbour Stays Colaba",
+  "area": "Colaba",
+  "number": "107",
+  "room_type": "Suite"
+ },
+ {
+  "property": "Harbour Stays Colaba",
+  "area": "Colaba",
+  "number": "108",
+  "room_type": "Suite"
+ },
+ {
+  "property": "Harbour Stays Colaba",
+  "area": "Colaba",
+  "number": "109",
+  "room_type": "Suite"
+ },
+ {
+  "property": "Harbour Stays Fort",
+  "area": "Fort",
+  "number": "101",
+  "room_type": "Classic Room"
+ },
+ {
+  "property": "Harbour Stays Fort",
+  "area": "Fort",
+  "number": "102",
+  "room_type": "Classic Room"
+ },
+ {
+  "property": "Harbour Stays Fort",
+  "area": "Fort",
+  "number": "103",
+  "room_type": "Classic Room"
+ },
+ {
+  "property": "Harbour Stays Fort",
+  "area": "Fort",
+  "number": "104",
+  "room_type": "Superior"
+ },
+ {
+  "property": "Harbour Stays Fort",
+  "area": "Fort",
+  "number": "105",
+  "room_type": "Superior"
+ },
+ {
+  "property": "Harbour Stays Fort",
+  "area": "Fort",
+  "number": "106",
+  "room_type": "Superior"
+ },
+ {
+  "property": "Harbour Stays Fort",
+  "area": "Fort",
+  "number": "107",
+  "room_type": "Executive Suite"
+ },
+ {
+  "property": "Harbour Stays Fort",
+  "area": "Fort",
+  "number": "108",
+  "room_type": "Executive Suite"
+ },
+ {
+  "property": "Harbour Stays Fort",
+  "area": "Fort",
+  "number": "109",
+  "room_type": "Executive Suite"
+ },
+ {
+  "property": "Harbour Stays Marine Lines",
+  "area": "Marine Lines",
+  "number": "101",
+  "room_type": "Std"
+ },
+ {
+  "property": "Harbour Stays Marine Lines",
+  "area": "Marine Lines",
+  "number": "102",
+  "room_type": "Std"
+ },
+ {
+  "property": "Harbour Stays Marine Lines",
+  "area": "Marine Lines",
+  "number": "103",
+  "room_type": "Std"
+ },
+ {
+  "property": "Harbour Stays Marine Lines",
+  "area": "Marine Lines",
+  "number": "104",
+  "room_type": "DLX"
+ },
+ {
+  "property": "Harbour Stays Marine Lines",
+  "area": "Marine Lines",
+  "number": "105",
+  "room_type": "DLX"
+ },
+ {
+  "property": "Harbour Stays Marine Lines",
+  "area": "Marine Lines",
+  "number": "106",
+  "room_type": "DLX"
+ },
+ {
+  "property": "Harbour Stays Marine Lines",
+  "area": "Marine Lines",
+  "number": "107",
+  "room_type": "Royal Suite"
+ },
+ {
+  "property": "Harbour Stays Marine Lines",
+  "area": "Marine Lines",
+  "number": "108",
+  "room_type": "Royal Suite"
+ },
+ {
+  "property": "Harbour Stays Marine Lines",
+  "area": "Marine Lines",
+  "number": "109",
+  "room_type": "Royal Suite"
+ },
+ {
+  "property": "Harbour Stays Worli",
+  "area": "Worli",
+  "number": "101",
+  "room_type": "Standard"
+ },
+ {
+  "property": "Harbour Stays Worli",
+  "area": "Worli",
+  "number": "102",
+  "room_type": "Standard"
+ },
+ {
+  "property": "Harbour Stays Worli",
+  "area": "Worli",
+  "number": "103",
+  "room_type": "Standard"
+ },
+ {
+  "property": "Harbour Stays Worli",
+  "area": "Worli",
+  "number": "104",
+  "room_type": "Deluxe"
+ },
+ {
+  "property": "Harbour Stays Worli",
+  "area": "Worli",
+  "number": "105",
+  "room_type": "Deluxe"
+ },
+ {
+  "property": "Harbour Stays Worli",
+  "area": "Worli",
+  "number": "106",
+  "room_type": "Deluxe"
+ },
+ {
+  "property": "Harbour Stays Worli",
+  "area": "Worli",
+  "number": "107",
+  "room_type": "Suite"
+ },
+ {
+  "property": "Harbour Stays Worli",
+  "area": "Worli",
+  "number": "108",
+  "room_type": "Suite"
+ },
+ {
+  "property": "Harbour Stays Worli",
+  "area": "Worli",
+  "number": "109",
+  "room_type": "Suite"
+ },
+ {
+  "property": "Harbour Stays Dadar",
+  "area": "Dadar",
+  "number": "101",
+  "room_type": "Classic Room"
+ },
+ {
+  "property": "Harbour Stays Dadar",
+  "area": "Dadar",
+  "number": "102",
+  "room_type": "Classic Room"
+ },
+ {
+  "property": "Harbour Stays Dadar",
+  "area": "Dadar",
+  "number": "103",
+  "room_type": "Classic Room"
+ },
+ {
+  "property": "Harbour Stays Dadar",
+  "area": "Dadar",
+  "number": "104",
+  "room_type": "Superior"
+ },
+ {
+  "property": "Harbour Stays Dadar",
+  "area": "Dadar",
+  "number": "105",
+  "room_type": "Superior"
+ },
+ {
+  "property": "Harbour Stays Dadar",
+  "area": "Dadar",
+  "number": "106",
+  "room_type": "Superior"
+ },
+ {
+  "property": "Harbour Stays Dadar",
+  "area": "Dadar",
+  "number": "107",
+  "room_type": "Executive Suite"
+ },
+ {
+  "property": "Harbour Stays Dadar",
+  "area": "Dadar",
+  "number": "108",
+  "room_type": "Executive Suite"
+ },
+ {
+  "property": "Harbour Stays Dadar",
+  "area": "Dadar",
+  "number": "109",
+  "room_type": "Executive Suite"
+ },
+ {
+  "property": "Harbour Stays Bandra",
+  "area": "Bandra",
+  "number": "101",
+  "room_type": "Std"
+ },
+ {
+  "property": "Harbour Stays Bandra",
+  "area": "Bandra",
+  "number": "102",
+  "room_type": "Std"
+ },
+ {
+  "property": "Harbour Stays Bandra",
+  "area": "Bandra",
+  "number": "103",
+  "room_type": "Std"
+ },
+ {
+  "property": "Harbour Stays Bandra",
+  "area": "Bandra",
+  "number": "104",
+  "room_type": "DLX"
+ },
+ {
+  "property": "Harbour Stays Bandra",
+  "area": "Bandra",
+  "number": "105",
+  "room_type": "DLX"
+ },
+ {
+  "property": "Harbour Stays Bandra",
+  "area": "Bandra",
+  "number": "106",
+  "room_type": "DLX"
+ },
+ {
+  "property": "Harbour Stays Bandra",
+  "area": "Bandra",
+  "number": "107",
+  "room_type": "Royal Suite"
+ },
+ {
+  "property": "Harbour Stays Bandra",
+  "area": "Bandra",
+  "number": "108",
+  "room_type": "Royal Suite"
+ },
+ {
+  "property": "Harbour Stays Bandra",
+  "area": "Bandra",
+  "number": "109",
+  "room_type": "Royal Suite"
+ },
+ {
+  "property": "Harbour Stays Khar",
+  "area": "Khar",
+  "number": "101",
+  "room_type": "Standard"
+ },
+ {
+  "property": "Harbour Stays Khar",
+  "area": "Khar",
+  "number": "102",
+  "room_type": "Standard"
+ },
+ {
+  "property": "Harbour Stays Khar",
+  "area": "Khar",
+  "number": "103",
+  "room_type": "Standard"
+ },
+ {
+  "property": "Harbour Stays Khar",
+  "area": "Khar",
+  "number": "104",
+  "room_type": "Deluxe"
+ },
+ {
+  "property": "Harbour Stays Khar",
+  "area": "Khar",
+  "number": "105",
+  "room_type": "Deluxe"
+ },
+ {
+  "property": "Harbour Stays Khar",
+  "area": "Khar",
+  "number": "106",
+  "room_type": "Deluxe"
+ },
+ {
+  "property": "Harbour Stays Khar",
+  "area": "Khar",
+  "number": "107",
+  "room_type": "Suite"
+ },
+ {
+  "property": "Harbour Stays Khar",
+  "area": "Khar",
+  "number": "108",
+  "room_type": "Suite"
+ },
+ {
+  "property": "Harbour Stays Khar",
+  "area": "Khar",
+  "number": "109",
+  "room_type": "Suite"
+ },
+ {
+  "property": "Harbour Stays Santacruz",
+  "area": "Santacruz",
+  "number": "101",
+  "room_type": "Classic Room"
+ },
+ {
+  "property": "Harbour Stays Santacruz",
+  "area": "Santacruz",
+  "number": "102",
+  "room_type": "Classic Room"
+ },
+ {
+  "property": "Harbour Stays Santacruz",
+  "area": "Santacruz",
+  "number": "103",
+  "room_type": "Classic Room"
+ },
+ {
+  "property": "Harbour Stays Santacruz",
+  "area": "Santacruz",
+  "number": "104",
+  "room_type": "Superior"
+ },
+ {
+  "property": "Harbour Stays Santacruz",
+  "area": "Santacruz",
+  "number": "105",
+  "room_type": "Superior"
+ },
+ {
+  "property": "Harbour Stays Santacruz",
+  "area": "Santacruz",
+  "number": "106",
+  "room_type": "Superior"
+ },
+ {
+  "property": "Harbour Stays Santacruz",
+  "area": "Santacruz",
+  "number": "107",
+  "room_type": "Executive Suite"
+ },
+ {
+  "property": "Harbour Stays Santacruz",
+  "area": "Santacruz",
+  "number": "108",
+  "room_type": "Executive Suite"
+ },
+ {
+  "property": "Harbour Stays Santacruz",
+  "area": "Santacruz",
+  "number": "109",
+  "room_type": "Executive Suite"
+ },
+ {
+  "property": "Harbour Stays Juhu",
+  "area": "Juhu",
+  "number": "101",
+  "room_type": "Std"
+ },
+ {
+  "property": "Harbour Stays Juhu",
+  "area": "Juhu",
+  "number": "102",
+  "room_type": "Std"
+ },
+ {
+  "property": "Harbour Stays Juhu",
+  "area": "Juhu",
+  "number": "103",
+  "room_type": "Std"
+ },
+ {
+  "property": "Harbour Stays Juhu",
+  "area": "Juhu",
+  "number": "104",
+  "room_type": "DLX"
+ },
+ {
+  "property": "Harbour Stays Juhu",
+  "area": "Juhu",
+  "number": "105",
+  "room_type": "DLX"
+ },
+ {
+  "property": "Harbour Stays Juhu",
+  "area": "Juhu",
+  "number": "106",
+  "room_type": "DLX"
+ },
+ {
+  "property": "Harbour Stays Juhu",
+  "area": "Juhu",
+  "number": "107",
+  "room_type": "Royal Suite"
+ },
+ {
+  "property": "Harbour Stays Juhu",
+  "area": "Juhu",
+  "number": "108",
+  "room_type": "Royal Suite"
+ },
+ {
+  "property": "Harbour Stays Juhu",
+  "area": "Juhu",
+  "number": "109",
+  "room_type": "Royal Suite"
+ },
+ {
+  "property": "Harbour Stays Andheri",
+  "area": "Andheri",
+  "number": "101",
+  "room_type": "Standard"
+ },
+ {
+  "property": "Harbour Stays Andheri",
+  "area": "Andheri",
+  "number": "102",
+  "room_type": "Standard"
+ },
+ {
+  "property": "Harbour Stays Andheri",
+  "area": "Andheri",
+  "number": "103",
+  "room_type": "Standard"
+ },
+ {
+  "property": "Harbour Stays Andheri",
+  "area": "Andheri",
+  "number": "104",
+  "room_type": "Deluxe"
+ },
+ {
+  "property": "Harbour Stays Andheri",
+  "area": "Andheri",
+  "number": "105",
+  "room_type": "Deluxe"
+ },
+ {
+  "property": "Harbour Stays Andheri",
+  "area": "Andheri",
+  "number": "106",
+  "room_type": "Deluxe"
+ },
+ {
+  "property": "Harbour Stays Andheri",
+  "area": "Andheri",
+  "number": "107",
+  "room_type": "Suite"
+ },
+ {
+  "property": "Harbour Stays Andheri",
+  "area": "Andheri",
+  "number": "108",
+  "room_type": "Suite"
+ },
+ {
+  "property": "Harbour Stays Andheri",
+  "area": "Andheri",
+  "number": "109",
+  "room_type": "Suite"
+ },
+ {
+  "property": "Harbour Stays Powai",
+  "area": "Powai",
+  "number": "101",
+  "room_type": "Classic Room"
+ },
+ {
+  "property": "Harbour Stays Powai",
+  "area": "Powai",
+  "number": "102",
+  "room_type": "Classic Room"
+ },
+ {
+  "property": "Harbour Stays Powai",
+  "area": "Powai",
+  "number": "103",
+  "room_type": "Classic Room"
+ },
+ {
+  "property": "Harbour Stays Powai",
+  "area": "Powai",
+  "number": "104",
+  "room_type": "Superior"
+ },
+ {
+  "property": "Harbour Stays Powai",
+  "area": "Powai",
+  "number": "105",
+  "room_type": "Superior"
+ },
+ {
+  "property": "Harbour Stays Powai",
+  "area": "Powai",
+  "number": "106",
+  "room_type": "Superior"
+ },
+ {
+  "property": "Harbour Stays Powai",
+  "area": "Powai",
+  "number": "107",
+  "room_type": "Executive Suite"
+ },
+ {
+  "property": "Harbour Stays Powai",
+  "area": "Powai",
+  "number": "108",
+  "room_type": "Executive Suite"
+ },
+ {
+  "property": "Harbour Stays Powai",
+  "area": "Powai",
+  "number": "109",
+  "room_type": "Executive Suite"
+ },
+ {
+  "property": "Harbour Stays Goregaon",
+  "area": "Goregaon",
+  "number": "101",
+  "room_type": "Std"
+ },
+ {
+  "property": "Harbour Stays Goregaon",
+  "area": "Goregaon",
+  "number": "102",
+  "room_type": "Std"
+ },
+ {
+  "property": "Harbour Stays Goregaon",
+  "area": "Goregaon",
+  "number": "103",
+  "room_type": "Std"
+ },
+ {
+  "property": "Harbour Stays Goregaon",
+  "area": "Goregaon",
+  "number": "104",
+  "room_type": "DLX"
+ },
+ {
+  "property": "Harbour Stays Goregaon",
+  "area": "Goregaon",
+  "number": "105",
+  "room_type": "DLX"
+ },
+ {
+  "property": "Harbour Stays Goregaon",
+  "area": "Goregaon",
+  "number": "106",
+  "room_type": "DLX"
+ },
+ {
+  "property": "Harbour Stays Goregaon",
+  "area": "Goregaon",
+  "number": "107",
+  "room_type": "Royal Suite"
+ },
+ {
+  "property": "Harbour Stays Goregaon",
+  "area": "Goregaon",
+  "number": "108",
+  "room_type": "Royal Suite"
+ },
+ {
+  "property": "Harbour Stays Goregaon",
+  "area": "Goregaon",
+  "number": "109",
+  "room_type": "Royal Suite"
+ },
+ {
+  "property": "Harbour Stays Malad",
+  "area": "Malad",
+  "number": "101",
+  "room_type": "Standard"
+ },
+ {
+  "property": "Harbour Stays Malad",
+  "area": "Malad",
+  "number": "102",
+  "room_type": "Standard"
+ },
+ {
+  "property": "Harbour Stays Malad",
+  "area": "Malad",
+  "number": "103",
+  "room_type": "Standard"
+ },
+ {
+  "property": "Harbour Stays Malad",
+  "area": "Malad",
+  "number": "104",
+  "room_type": "Deluxe"
+ },
+ {
+  "property": "Harbour Stays Malad",
+  "area": "Malad",
+  "number": "105",
+  "room_type": "Deluxe"
+ },
+ {
+  "property": "Harbour Stays Malad",
+  "area": "Malad",
+  "number": "106",
+  "room_type": "Deluxe"
+ },
+ {
+  "property": "Harbour Stays Malad",
+  "area": "Malad",
+  "number": "107",
+  "room_type": "Suite"
+ },
+ {
+  "property": "Harbour Stays Malad",
+  "area": "Malad",
+  "number": "108",
+  "room_type": "Suite"
+ },
+ {
+  "property": "Harbour Stays Malad",
+  "area": "Malad",
+  "number": "109",
+  "room_type": "Suite"
+ },
+ {
+  "property": "Harbour Stays Borivali",
+  "area": "Borivali",
+  "number": "101",
+  "room_type": "Classic Room"
+ },
+ {
+  "property": "Harbour Stays Borivali",
+  "area": "Borivali",
+  "number": "102",
+  "room_type": "Classic Room"
+ },
+ {
+  "property": "Harbour Stays Borivali",
+  "area": "Borivali",
+  "number": "103",
+  "room_type": "Classic Room"
+ },
+ {
+  "property": "Harbour Stays Borivali",
+  "area": "Borivali",
+  "number": "104",
+  "room_type": "Superior"
+ },
+ {
+  "property": "Harbour Stays Borivali",
+  "area": "Borivali",
+  "number": "105",
+  "room_type": "Superior"
+ },
+ {
+  "property": "Harbour Stays Borivali",
+  "area": "Borivali",
+  "number": "106",
+  "room_type": "Superior"
+ },
+ {
+  "property": "Harbour Stays Borivali",
+  "area": "Borivali",
+  "number": "107",
+  "room_type": "Executive Suite"
+ },
+ {
+  "property": "Harbour Stays Borivali",
+  "area": "Borivali",
+  "number": "108",
+  "room_type": "Executive Suite"
+ },
+ {
+  "property": "Harbour Stays Borivali",
+  "area": "Borivali",
+  "number": "109",
+  "room_type": "Executive Suite"
+ }
+]

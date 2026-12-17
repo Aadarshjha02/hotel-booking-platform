@@ -1,0 +1,14 @@
+{
+  "name": "hotel-backend",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "data": "node scripts/generate-data.js",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10",
+    "pg": "^8.23.1"
+  }
+}

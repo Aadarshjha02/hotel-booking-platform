@@ -1,0 +1,506 @@
+[
+ {
+  "property": "Harbour Stays Colaba",
+  "guest": "Sara",
+  "rating": 5,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Colaba",
+  "guest": "Rohan",
+  "rating": 5,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Colaba",
+  "guest": "Kabir",
+  "rating": 4,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Colaba",
+  "guest": "Sara",
+  "rating": 3,
+  "comment": "Clean room"
+ },
+ {
+  "property": "Harbour Stays Colaba",
+  "guest": "Nisha",
+  "rating": 4,
+  "comment": "Clean room"
+ },
+ {
+  "property": "Harbour Stays Colaba",
+  "guest": "Sara",
+  "rating": 3,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Fort",
+  "guest": "Dev",
+  "rating": 5,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Fort",
+  "guest": "Vikram",
+  "rating": 3,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Fort",
+  "guest": "Kabir",
+  "rating": 3,
+  "comment": "Clean room"
+ },
+ {
+  "property": "Harbour Stays Fort",
+  "guest": "Asha",
+  "rating": 4,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Fort",
+  "guest": "Nisha",
+  "rating": 5,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Fort",
+  "guest": "Sara",
+  "rating": 4,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Marine Lines",
+  "guest": "Nisha",
+  "rating": 4,
+  "comment": "Clean room"
+ },
+ {
+  "property": "Harbour Stays Marine Lines",
+  "guest": "Sara",
+  "rating": 5,
+  "comment": "Clean room"
+ },
+ {
+  "property": "Harbour Stays Marine Lines",
+  "guest": "Dev",
+  "rating": 3,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Marine Lines",
+  "guest": "Nisha",
+  "rating": 5,
+  "comment": "Good location"
+ },
+ {
+  "property": "Harbour Stays Marine Lines",
+  "guest": "Sara",
+  "rating": 5,
+  "comment": "Clean room"
+ },
+ {
+  "property": "Harbour Stays Marine Lines",
+  "guest": "Vikram",
+  "rating": 4,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Worli",
+  "guest": "Vikram",
+  "rating": 3,
+  "comment": "Good location"
+ },
+ {
+  "property": "Harbour Stays Worli",
+  "guest": "Dev",
+  "rating": 5,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Worli",
+  "guest": "Sara",
+  "rating": 5,
+  "comment": "Clean room"
+ },
+ {
+  "property": "Harbour Stays Worli",
+  "guest": "Dev",
+  "rating": 5,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Worli",
+  "guest": "Rohan",
+  "rating": 5,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Worli",
+  "guest": "Sara",
+  "rating": 5,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Dadar",
+  "guest": "Kabir",
+  "rating": 5,
+  "comment": "Good location"
+ },
+ {
+  "property": "Harbour Stays Dadar",
+  "guest": "Rohan",
+  "rating": 5,
+  "comment": "Good location"
+ },
+ {
+  "property": "Harbour Stays Dadar",
+  "guest": "Meera",
+  "rating": 5,
+  "comment": "Good location"
+ },
+ {
+  "property": "Harbour Stays Dadar",
+  "guest": "Kabir",
+  "rating": 3,
+  "comment": "Good location"
+ },
+ {
+  "property": "Harbour Stays Dadar",
+  "guest": "Nisha",
+  "rating": 3,
+  "comment": "Good location"
+ },
+ {
+  "property": "Harbour Stays Dadar",
+  "guest": "Vikram",
+  "rating": 4,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Bandra",
+  "guest": "Kabir",
+  "rating": 5,
+  "comment": "Good location"
+ },
+ {
+  "property": "Harbour Stays Bandra",
+  "guest": "Meera",
+  "rating": 5,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Bandra",
+  "guest": "Dev",
+  "rating": 3,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Bandra",
+  "guest": "Nisha",
+  "rating": 5,
+  "comment": "Good location"
+ },
+ {
+  "property": "Harbour Stays Bandra",
+  "guest": "Rohan",
+  "rating": 4,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Bandra",
+  "guest": "Vikram",
+  "rating": 5,
+  "comment": "Good location"
+ },
+ {
+  "property": "Harbour Stays Khar",
+  "guest": "Sara",
+  "rating": 4,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Khar",
+  "guest": "Dev",
+  "rating": 4,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Khar",
+  "guest": "Dev",
+  "rating": 4,
+  "comment": "Good location"
+ },
+ {
+  "property": "Harbour Stays Khar",
+  "guest": "Meera",
+  "rating": 5,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Khar",
+  "guest": "Kabir",
+  "rating": 4,
+  "comment": "Good location"
+ },
+ {
+  "property": "Harbour Stays Khar",
+  "guest": "Nisha",
+  "rating": 5,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Santacruz",
+  "guest": "Sara",
+  "rating": 5,
+  "comment": "Good location"
+ },
+ {
+  "property": "Harbour Stays Santacruz",
+  "guest": "Asha",
+  "rating": 4,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Santacruz",
+  "guest": "Asha",
+  "rating": 5,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Santacruz",
+  "guest": "Asha",
+  "rating": 5,
+  "comment": "Good location"
+ },
+ {
+  "property": "Harbour Stays Santacruz",
+  "guest": "Dev",
+  "rating": 4,
+  "comment": "Good location"
+ },
+ {
+  "property": "Harbour Stays Santacruz",
+  "guest": "Sara",
+  "rating": 4,
+  "comment": "Clean room"
+ },
+ {
+  "property": "Harbour Stays Juhu",
+  "guest": "Nisha",
+  "rating": 3,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Juhu",
+  "guest": "Asha",
+  "rating": 4,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Juhu",
+  "guest": "Meera",
+  "rating": 3,
+  "comment": "Good location"
+ },
+ {
+  "property": "Harbour Stays Juhu",
+  "guest": "Asha",
+  "rating": 4,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Juhu",
+  "guest": "Rohan",
+  "rating": 3,
+  "comment": "Good location"
+ },
+ {
+  "property": "Harbour Stays Juhu",
+  "guest": "Kabir",
+  "rating": 3,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Andheri",
+  "guest": "Dev",
+  "rating": 5,
+  "comment": "Good location"
+ },
+ {
+  "property": "Harbour Stays Andheri",
+  "guest": "Rohan",
+  "rating": 3,
+  "comment": "Clean room"
+ },
+ {
+  "property": "Harbour Stays Andheri",
+  "guest": "Nisha",
+  "rating": 4,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Andheri",
+  "guest": "Sara",
+  "rating": 4,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Andheri",
+  "guest": "Asha",
+  "rating": 3,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Andheri",
+  "guest": "Sara",
+  "rating": 5,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Powai",
+  "guest": "Meera",
+  "rating": 3,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Powai",
+  "guest": "Asha",
+  "rating": 5,
+  "comment": "Clean room"
+ },
+ {
+  "property": "Harbour Stays Powai",
+  "guest": "Asha",
+  "rating": 3,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Powai",
+  "guest": "Asha",
+  "rating": 3,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Powai",
+  "guest": "Sara",
+  "rating": 3,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Powai",
+  "guest": "Dev",
+  "rating": 3,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Goregaon",
+  "guest": "Rohan",
+  "rating": 4,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Goregaon",
+  "guest": "Nisha",
+  "rating": 5,
+  "comment": "Good location"
+ },
+ {
+  "property": "Harbour Stays Goregaon",
+  "guest": "Nisha",
+  "rating": 5,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Goregaon",
+  "guest": "Sara",
+  "rating": 3,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Goregaon",
+  "guest": "Nisha",
+  "rating": 4,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Goregaon",
+  "guest": "Asha",
+  "rating": 4,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Malad",
+  "guest": "Meera",
+  "rating": 4,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Malad",
+  "guest": "Meera",
+  "rating": 5,
+  "comment": "Good location"
+ },
+ {
+  "property": "Harbour Stays Malad",
+  "guest": "Rohan",
+  "rating": 5,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Malad",
+  "guest": "Kabir",
+  "rating": 4,
+  "comment": "Clean room"
+ },
+ {
+  "property": "Harbour Stays Malad",
+  "guest": "Nisha",
+  "rating": 4,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Malad",
+  "guest": "Asha",
+  "rating": 4,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Borivali",
+  "guest": "Sara",
+  "rating": 5,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Borivali",
+  "guest": "Vikram",
+  "rating": 5,
+  "comment": "Clean room"
+ },
+ {
+  "property": "Harbour Stays Borivali",
+  "guest": "Rohan",
+  "rating": 3,
+  "comment": "Helpful staff"
+ },
+ {
+  "property": "Harbour Stays Borivali",
+  "guest": "Meera",
+  "rating": 3,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Borivali",
+  "guest": "Dev",
+  "rating": 5,
+  "comment": "Slow check-in"
+ },
+ {
+  "property": "Harbour Stays Borivali",
+  "guest": "Vikram",
+  "rating": 4,
+  "comment": "Clean room"
+ }
+]
