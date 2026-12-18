@@ -19,3 +19,6 @@ Step 1 of the build: database schema and sample data (synthetic, 14 properties).
 
 ## Step 3: hotels, rooms, search, bookings, uploads, dashboard
 Re-run `npm run seed` once (the rooms table gained a rate column), then `npm test`.
+
+## Step 4: website
+Open two terminals. Terminal 1: `cd backend && npm start`. Terminal 2: `cd frontend && npm install && npm run dev`, then open http://localhost:5173
