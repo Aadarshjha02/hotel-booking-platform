@@ -16,3 +16,6 @@ Step 1 of the build: database schema and sample data (synthetic, 14 properties).
 
 ## Step 2: login
 `npm run secret` once, then `npm test` and `npm start`.
+
+## Step 3: hotels, rooms, search, bookings, uploads, dashboard
+Re-run `npm run seed` once (the rooms table gained a rate column), then `npm test`.

@@ -30,6 +30,7 @@ CREATE TABLE rooms (
   property_id INT NOT NULL REFERENCES properties ON DELETE CASCADE,
   room_type_id INT NOT NULL REFERENCES room_types,
   number TEXT NOT NULL,
+  base_rate_inr NUMERIC(10,2) NOT NULL CHECK (base_rate_inr > 0),
   UNIQUE (property_id, number)
 );
 CREATE TABLE bookings (

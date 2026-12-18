@@ -13,6 +13,7 @@ const standard = { 'standard': 'Standard', 'classic room': 'Standard', 'std': 'S
   'deluxe': 'Deluxe', 'superior': 'Deluxe', 'dlx': 'Deluxe',
   'suite': 'Suite', 'executive suite': 'Suite', 'royal suite': 'Suite' };
 
+const baseRate = { Standard: 3500, Deluxe: 5200, Suite: 9000 };
 const db = new pg.Client({ connectionString: DATABASE_URL });
 await db.connect();
 const one = async (sql, values) => (await db.query(sql, values)).rows[0];
@@ -33,7 +34,8 @@ try {
     const type = types[standard[r.room_type.trim().toLowerCase()]];
     if (!type) throw new Error(`Unknown room type: ${r.room_type}`);
     await db.query('INSERT INTO room_type_aliases VALUES ($1,$2,$3) ON CONFLICT DO NOTHING', [pid, r.room_type, type]);
-    rooms[`${r.property}|${r.number}`] = (await one('INSERT INTO rooms (property_id,room_type_id,number) VALUES ($1,$2,$3) RETURNING id', [pid, type, r.number])).id;
+    rooms[`${r.property}|${r.number}`] = (await one('INSERT INTO rooms (property_id,room_type_id,number,base_rate_inr) VALUES ($1,$2,$3,$4) RETURNING id',
+      [pid, type, r.number, baseRate[standard[r.room_type.trim().toLowerCase()]]])).id;
   }
 
   for (const b of json('bookings')) {
