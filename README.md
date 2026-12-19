@@ -2,8 +2,10 @@
 
 A full-stack booking site for a fictional group of 14 boutique hotels in Mumbai. Guests search for free rooms, book and cancel. Admins see occupancy, ADR and RevPAR. All hotel data is made up for this project.
 
-**Live site:** _added after deployment_  
-**API:** _added after deployment_
+**Live site:** https://hotel-booking-platform-peach.vercel.app/  
+**API:** https://harbour-stays-api.onrender.com/api/health  
+
+The back end runs on a free Render plan that sleeps when idle, so the first visit after a quiet period can take up to a minute.
 
 ## Features
 - Sign-up and login with JWT access tokens and one-time refresh tokens; roles for users and admins
