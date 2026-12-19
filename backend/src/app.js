@@ -10,6 +10,8 @@ import { uploadDir } from './upload.js';
 if (!process.env.JWT_SECRET) throw new Error('JWT_SECRET is missing. Run: npm run secret');
 
 export const app = express();
+// Render and Vercel sit in front of the server; without this, rate limits would see their address instead of the visitor's.
+app.set('trust proxy', 1);
 app.use(express.json({ limit: '100kb' }), cookieParser());
 app.use('/uploads', express.static(uploadDir, { maxAge: '7d' }));
 

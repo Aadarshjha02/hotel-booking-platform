@@ -38,20 +38,26 @@ try {
       [pid, type, r.number, baseRate[standard[r.room_type.trim().toLowerCase()]]])).id;
   }
 
+  // Rows are loaded in bulk (one query per table) so it stays fast even when the database is far away.
+  const good = { room: [], guest: [], inn: [], out: [], rate: [], cur: [], inr: [], status: [] };
   for (const b of json('bookings')) {
     // do not guess bad dates: keep the record aside for a person to check
     if (b.check_out <= b.check_in) {
       await db.query('INSERT INTO import_issues (reason,raw) VALUES ($1,$2)', ['check_out is not after check_in', b]);
       continue;
     }
-    const inr = b.currency === 'USD' ? b.rate * USD_TO_INR : b.rate;
-    await db.query(`INSERT INTO bookings (room_id,guest_name,check_in,check_out,rate,currency,rate_inr,status)
-      VALUES ($1,$2,$3,$4,$5,$6,$7,$8)`,
-      [rooms[`${b.property}|${b.number}`], b.guest, b.check_in, b.check_out, b.rate, b.currency, inr, b.status]);
+    good.room.push(rooms[`${b.property}|${b.number}`]); good.guest.push(b.guest);
+    good.inn.push(b.check_in); good.out.push(b.check_out); good.rate.push(b.rate); good.cur.push(b.currency);
+    good.inr.push(b.currency === 'USD' ? b.rate * USD_TO_INR : b.rate); good.status.push(b.status);
   }
+  await db.query(`INSERT INTO bookings (room_id,guest_name,check_in,check_out,rate,currency,rate_inr,status)
+    SELECT * FROM unnest($1::int[],$2::text[],$3::date[],$4::date[],$5::numeric[],$6::text[],$7::numeric[],$8::text[])`,
+    [good.room, good.guest, good.inn, good.out, good.rate, good.cur, good.inr, good.status]);
 
-  for (const r of json('reviews'))
-    await db.query('INSERT INTO reviews (property_id,guest_name,rating,comment) VALUES ($1,$2,$3,$4)', [properties[r.property], r.guest, r.rating, r.comment]);
+  const reviews = json('reviews');
+  await db.query(`INSERT INTO reviews (property_id,guest_name,rating,comment)
+    SELECT * FROM unnest($1::int[],$2::text[],$3::int[],$4::text[])`,
+    [reviews.map((r) => properties[r.property]), reviews.map((r) => r.guest), reviews.map((r) => r.rating), reviews.map((r) => r.comment)]);
 
   await db.query('COMMIT');
   console.log(await one(`SELECT (SELECT count(*) FROM properties) AS properties, (SELECT count(*) FROM rooms) AS rooms,
